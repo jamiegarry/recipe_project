@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.db
+*.sqlite3
+*.log
+.claude/settings.local.json
+backups/
+.DS_Store
+random_notes.txt
+CLAUDE.md
+PLAN.md

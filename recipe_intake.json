@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Spaghetti",
+        "source_url": null,
+        "instructions": "Brown meat with seasoning. Boil water. Add pasta. Add sauce.",
+        "servings": 4,
+        "ingredients": [
+            {"name": "Penne", "quantity": 1, "unit": "box"},
+            {"name": "Sensitive Recipe Pasta Sauce", "quantity": 1, "unit": "jar"},
+            {"name": "Ground Pork", "quantity": 0.5, "unit": "lb"},
+            {"name": "Ground Beef", "quantity": 0.5, "unit": "lb"}
+        ]
+    },
+    {
+        "name": "Salmon with Rice and Asparagus",
+        "source_url": null,
+        "instructions": "Turn on rice cooker. Preheat oven. Place fish and asparagus in oven.",
+        "servings": 4,
+        "ingredients": [
+            {"name": "Salmon", "quantity": 2, "unit": "lb"},
+            {"name": "Asparagus", "quantity": 1, "unit": "unit"},
+            {"name": "White Rice", "quantity": 3, "unit": "cups"},
+            {"name": "Lemon", "quantity": 1, "unit": "whole"}
+        ]
+    }    
+]
