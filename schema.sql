@@ -10,7 +10,8 @@ CREATE TABLE IF NOT EXISTS recipes (
 CREATE TABLE IF NOT EXISTS ingredients (
     id        INTEGER PRIMARY KEY AUTOINCREMENT,
     name      TEXT NOT NULL UNIQUE,
-    is_staple INTEGER NOT NULL DEFAULT 0
+    is_staple INTEGER NOT NULL DEFAULT 0,
+    walmart_item_id TEXT UNIQUE
 );
 
 CREATE TABLE IF NOT EXISTS recipe_ingredients (
